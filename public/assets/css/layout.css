@@ -1,0 +1,25 @@
+.main {
+  padding: 20px;
+  padding-bottom: 90px;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.header p {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+@media (min-width: 1024px) {
+  .main {
+    margin-left: 260px;
+    padding: 32px;
+  }
+}

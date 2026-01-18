@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Arahkan root ke folder public
+RewriteCond %{REQUEST_URI} !^/public/
+RewriteRule ^(.*)$ public/$1 [L]
+
+# Security: blok folder config
+<Directory "config">
+  Deny from all
+</Directory>

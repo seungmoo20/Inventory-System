@@ -1,0 +1,8 @@
+# database config (jika beda server)
+config/database.php
+
+# upload user
+public/uploads/
+
+# laragon
+.env
